@@ -39,7 +39,10 @@ const Navbar = () => {
         <div className="flex justify-between items-center py-4 max-lg:px-4 max-lg:py-3">
              
           
-          <Laptop className="w-8 h-8 text-gradient-primary cursor-pointer" />
+          <div className="flex items-center gap-2">
+            <Laptop className="w-8 h-8 text-gradient-primary cursor-pointer" />
+            <a href="mailto:rohitdhaka2110@gmail.com" className="text-gradient-primary">hey@rohitdhaka.com</a>
+          </div>
           
           <nav className="flex xl:gap-[40px] gap-[12px] 2xl:gap-[40px] items-center ">
             <ul
