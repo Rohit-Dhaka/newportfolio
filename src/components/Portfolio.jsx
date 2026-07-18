@@ -292,7 +292,7 @@ const Portfolio = () => {
   muted
   loop
   controls={false}
-  className=" -translate-x-2 translate-y-2  shadow-md rounded-lg"
+  className=" sm:-translate-x-2 sm:translate-y-2  shadow-md rounded-lg"
 />
 
                 </div>
