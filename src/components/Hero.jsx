@@ -7,7 +7,6 @@ import {
 import React, {  useState } from "react";
 import { Typewriter } from "react-simple-typewriter";
 import {  SOCIAL_ICON_LINKS } from "../common/Helper";
-import Aboutimg from '../assets/images/rohit.jpg'
 
 const Hero = () => {
 
@@ -59,12 +58,9 @@ const handleDownload = () => {
         </div>
 
         
-        <div className="flex max-sm:flex-col sm:text-6xl text-5xl gap-4 ">
-        <h3 className=" text-white  mb-3 flex items-center gap-2 max-sm:justify-center ">Hey, I'm   {"   "}
-
-          <img src={Aboutimg} alt="" className="h-20 w-20 rounded-lg border-3 border-[#667EEA]" />
-        </h3>
-          <h1 className=" pb-8  font-bold sm:mb-4 heading-primary">
+        <h3 className="block text-white text-4xl mb-3">Hey, I'm</h3>
+        <div >
+          <h1 className="text-7xl pb-8 lg:text-8xl font-bold sm:mb-4 heading-primary">
             Rohit Dhaka
           </h1>
         </div>
@@ -101,7 +97,7 @@ const handleDownload = () => {
             })}
           </div>
         </div>        
-        <div className="flex max-sm:flex-col  gap-6 justify-center lg:justify-start mb-8 animate-fade-in  items-center" style={{ animationDelay: '0.8s' }}>
+        <div className="flex  gap-6 justify-center lg:justify-start mb-8 animate-fade-in" style={{ animationDelay: '0.8s' }}>
          <button
   onClick={handleDownload}
   className="bg-gradient-to-r px-6 py-4 rounded-[50px] gap-2 flex from-gradient-primary to-gradient-secondary hover:from-gradient-secondary hover:to-gradient-accent text-white items-center"
@@ -124,7 +120,7 @@ const handleDownload = () => {
   </span>
 </button>
 
-  <p >Feel free to explore my portfolio and reach out <br/> — I'd love to connect!</p>
+
      
         </div>
 
